@@ -76,25 +76,6 @@ These segments help businesses focus on customer retention and targeted marketin
 
 ---
 
-## 📂 Project Structure
-
-```
-RFM_Analysis
-│
-├── data
-│   └── dataset.csv
-│
-├── notebooks
-│   └── rfm_analysis.ipynb
-│
-├── images
-│   └── visualizations
-│
-└── README.md
-```
-
----
-
 ## ▶️ How to Run the Project
 
 1. Clone the repository
@@ -116,11 +97,3 @@ pip install pandas numpy matplotlib seaborn
 ```
 
 4. Open the Jupyter Notebook or Google Colab file and run the analysis.
-
----
-
-## 🚀 Future Improvements
-- Build a customer churn prediction model
-- Apply machine learning for advanced customer segmentation
-- Create an interactive dashboard using Power BI or Tableau
-- Deploy a web-based analytics dashboard
