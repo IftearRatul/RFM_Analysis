@@ -1,0 +1,1 @@
+SELECT * FROM `rfm-001.sales.rfm202512` LIMIT 10
